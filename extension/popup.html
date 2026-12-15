@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Today's horoscope</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="head">
+    <div class="brand">✦ Psychic Outlook</div>
+    <label class="select">
+      <span class="sr">Your sign</span>
+      <select id="sign"></select>
+    </label>
+  </header>
+
+  <section id="horo" class="horo"></section>
+
+  <section class="cardline">
+    <div class="mini" id="miniSym">✦</div>
+    <div>
+      <div class="label">Card of the day</div>
+      <div id="cardText" class="cardtext"></div>
+    </div>
+    <button id="openTab" class="btn" type="button">Open</button>
+  </section>
+
+  <footer class="foot">
+    <a id="lZodiac" target="_blank" rel="noopener">Zodiac compatibility</a>
+    <a id="lHome" target="_blank" rel="noopener">psychicoutlook.com</a>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="daily.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

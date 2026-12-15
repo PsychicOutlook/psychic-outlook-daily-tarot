@@ -1,0 +1,51 @@
+:root {
+  --ink: #f3ecff; --muted: #b8a9d6; --gold: #e8c77a;
+  --gold-soft: rgba(232, 199, 122, .35); --line: rgba(232, 199, 122, .22);
+  --serif: Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+body {
+  width: 340px; margin: 0; padding: 14px 16px 12px;
+  font-family: "Segoe UI", system-ui, sans-serif; font-size: 13px; color: var(--ink);
+  background: radial-gradient(ellipse at 0% 0%, #3b1d6e, transparent 70%), #160c2e;
+}
+.head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+.brand { font-family: var(--serif); color: var(--gold); font-size: 15px; letter-spacing: .5px; }
+select {
+  background: rgba(255, 255, 255, .06); color: var(--ink); border: 1px solid var(--line);
+  border-radius: 8px; padding: 5px 8px; font: inherit;
+}
+select option { background: #1e1140; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.horo { background: rgba(28, 16, 56, .7); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.horo h1 { font-family: var(--serif); font-size: 20px; font-weight: 600; margin: 0; }
+.horo .g { color: var(--gold); margin-right: 6px; }
+.theme { color: var(--gold); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin: 4px 0 8px; }
+.horo p { line-height: 1.55; margin: 0 0 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.chip { font-size: 11px; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,.05); }
+.chip b { color: var(--gold); font-weight: 600; }
+.empty { color: var(--muted); text-align: center; padding: 18px 6px; line-height: 1.5; }
+
+.cardline {
+  display: grid; grid-template-columns: 40px 1fr auto; gap: 10px; align-items: center;
+  margin-top: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 14px;
+  background: rgba(255, 255, 255, .04);
+}
+.mini {
+  width: 40px; height: 56px; border-radius: 6px; display: grid; place-items: center; font-size: 20px;
+  background: linear-gradient(160deg, #3a1f6e, #1b1040); border: 1px solid var(--gold-soft); color: var(--gold);
+}
+.mini.open { background: linear-gradient(170deg, #fbf3e2, #ead9b8); }
+.label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.5px; }
+.cardtext { font-family: var(--serif); font-size: 15px; margin-top: 2px; }
+.btn {
+  background: var(--gold); color: #24133f; border: 0; border-radius: 8px; padding: 6px 12px;
+  font: inherit; font-weight: 600; cursor: pointer;
+}
+.btn:hover { filter: brightness(1.08); }
+
+.foot { display: flex; justify-content: space-between; margin-top: 12px; font-size: 12px; }
+.foot a { color: var(--muted); text-decoration: none; }
+.foot a:hover { color: var(--gold); }

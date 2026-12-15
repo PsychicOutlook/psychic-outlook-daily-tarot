@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Tab</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="clock" id="clock"></div>
+    <div class="date" id="date"></div>
+    <div class="moon" id="moon"></div>
+  </header>
+
+  <main class="layout">
+    <section class="card-area">
+      <p class="eyebrow">Your card of the day</p>
+      <button id="card" class="card" type="button" aria-label="Reveal your card of the day">
+        <span class="card-inner">
+          <span class="face back">
+            <span class="back-star">✦</span>
+            <span class="back-hint">Tap to reveal</span>
+          </span>
+          <span class="face front">
+            <span class="numeral" id="cNum"></span>
+            <span class="symbol" id="cSym"></span>
+            <span class="cname" id="cName"></span>
+            <span class="orient" id="cOrient"></span>
+          </span>
+        </span>
+      </button>
+      <p class="hint" id="cardHint">Take a breath, think of your day, then turn the card.</p>
+    </section>
+
+    <section class="panel">
+      <div id="reading" class="reading" hidden>
+        <h1 id="rTitle"></h1>
+        <p class="keys" id="rKeys"></p>
+        <p id="rText"></p>
+        <p class="reflect"><span>Reflect:</span> <em id="rQ"></em></p>
+        <a class="cta" id="rLink" target="_blank" rel="noopener">Get a free love tarot reading →</a>
+      </div>
+
+      <div id="horo" class="horo"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a id="fHome" target="_blank" rel="noopener">Psychic Outlook</a>
+    <span>·</span>
+    <a id="fOracle" target="_blank" rel="noopener">Ask the Oracle Orb</a>
+    <span>·</span>
+    <span class="muted">For reflection and entertainment</span>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="daily.js"></script>
+  <script src="newtab.js"></script>
+</body>
+</html>
